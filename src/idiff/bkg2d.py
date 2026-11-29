@@ -23,7 +23,6 @@ from skimage.measure import label, regionprops
 from skimage.morphology import disk
 import cv2
 import numpy as np
-import onnxruntime as ort
 
 
 def rolling_ball(arr, radius=20):
@@ -291,6 +290,11 @@ class NeuralNetwork:
         -------
         None
         """
+        
+        # ONNX runtime = library needed to execute trained machine models.
+        # IMPORTANT: imported here - conflict with PyQt5!
+        import onnxruntime as ort
+        
         # Load ONNX model into an inference session.
         self.model = ort.InferenceSession(path, **kwargs)
 
