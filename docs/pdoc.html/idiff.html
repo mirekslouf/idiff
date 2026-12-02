@@ -33,6 +33,7 @@
                     <li><a href="idiff/deconv.html">deconv</a></li>
                     <li><a href="idiff/peaks.html">peaks</a></li>
                     <li><a href="idiff/psf.html">psf</a></li>
+                    <li><a href="idiff/sim2ddiff.html">sim2ddiff</a></li>
                     <li><a href="idiff/sim4dstem.html">sim4dstem</a></li>
             </ul>
 
@@ -63,6 +64,7 @@ idiff    </h1>
 <li><a href="idiff/deconv.html">idiff.deconv</a>    = advanced deconvolution methods (beyond RL)</li>
 <li><a href="idiff/peaks.html">idiff.peaks</a>     = functions to detect peaks on 2D diffraction patterns</li>
 <li><a href="idiff/psf.html">idiff.psf</a>       = functions to estimate 2D-PSF = 2D point spread function</li>
+<li><a href="idiff/sim2ddiff.html">idiff.sim2ddiff</a> = simulate 2D monocrystal diffraction patterns</li>
 <li><a href="idiff/sim4dstem.html">idiff.sim4dstem</a> = simulate 4D-STEM datasets with defined SNR ratio       </li>
 </ul>
 
@@ -87,21 +89,23 @@ idiff    </h1>
 </span><span id="L-7"><a href="#L-7"><span class="linenos"> 7</span></a><span class="sd">* idiff.deconv    = advanced deconvolution methods (beyond RL)</span>
 </span><span id="L-8"><a href="#L-8"><span class="linenos"> 8</span></a><span class="sd">* idiff.peaks     = functions to detect peaks on 2D diffraction patterns</span>
 </span><span id="L-9"><a href="#L-9"><span class="linenos"> 9</span></a><span class="sd">* idiff.psf       = functions to estimate 2D-PSF = 2D point spread function</span>
-</span><span id="L-10"><a href="#L-10"><span class="linenos">10</span></a><span class="sd">* idiff.sim4dstem = simulate 4D-STEM datasets with defined SNR ratio       </span>
-</span><span id="L-11"><a href="#L-11"><span class="linenos">11</span></a>
-</span><span id="L-12"><a href="#L-12"><span class="linenos">12</span></a><span class="sd">The modules/functions are employed in our diffraction-related packages:</span>
-</span><span id="L-13"><a href="#L-13"><span class="linenos">13</span></a>
-</span><span id="L-14"><a href="#L-14"><span class="linenos">14</span></a><span class="sd">* STEMDIFF = convert 4D-STEM datasets to 2D-powder diffractograms</span>
-</span><span id="L-15"><a href="#L-15"><span class="linenos">15</span></a><span class="sd">* EDIFF    = compare 2D-diffratograms with theoretically calculated. </span>
-</span><span id="L-16"><a href="#L-16"><span class="linenos">16</span></a><span class="sd">&#39;&#39;&#39;</span>
-</span><span id="L-17"><a href="#L-17"><span class="linenos">17</span></a>
-</span><span id="L-18"><a href="#L-18"><span class="linenos">18</span></a><span class="n">__version__</span> <span class="o">=</span> <span class="s2">&quot;0.1.4&quot;</span>
-</span><span id="L-19"><a href="#L-19"><span class="linenos">19</span></a>
-</span><span id="L-20"><a href="#L-20"><span class="linenos">20</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.bkg2d</span>
-</span><span id="L-21"><a href="#L-21"><span class="linenos">21</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.deconv</span>
-</span><span id="L-22"><a href="#L-22"><span class="linenos">22</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.peaks</span>
-</span><span id="L-23"><a href="#L-23"><span class="linenos">23</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.psf</span>
-</span><span id="L-24"><a href="#L-24"><span class="linenos">24</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.sim4dstem</span>
+</span><span id="L-10"><a href="#L-10"><span class="linenos">10</span></a><span class="sd">* idiff.sim2ddiff = simulate 2D monocrystal diffraction patterns</span>
+</span><span id="L-11"><a href="#L-11"><span class="linenos">11</span></a><span class="sd">* idiff.sim4dstem = simulate 4D-STEM datasets with defined SNR ratio       </span>
+</span><span id="L-12"><a href="#L-12"><span class="linenos">12</span></a>
+</span><span id="L-13"><a href="#L-13"><span class="linenos">13</span></a><span class="sd">The modules/functions are employed in our diffraction-related packages:</span>
+</span><span id="L-14"><a href="#L-14"><span class="linenos">14</span></a>
+</span><span id="L-15"><a href="#L-15"><span class="linenos">15</span></a><span class="sd">* STEMDIFF = convert 4D-STEM datasets to 2D-powder diffractograms</span>
+</span><span id="L-16"><a href="#L-16"><span class="linenos">16</span></a><span class="sd">* EDIFF    = compare 2D-diffratograms with theoretically calculated. </span>
+</span><span id="L-17"><a href="#L-17"><span class="linenos">17</span></a><span class="sd">&#39;&#39;&#39;</span>
+</span><span id="L-18"><a href="#L-18"><span class="linenos">18</span></a>
+</span><span id="L-19"><a href="#L-19"><span class="linenos">19</span></a><span class="n">__version__</span> <span class="o">=</span> <span class="s2">&quot;0.1.5&quot;</span>
+</span><span id="L-20"><a href="#L-20"><span class="linenos">20</span></a>
+</span><span id="L-21"><a href="#L-21"><span class="linenos">21</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.bkg2d</span>
+</span><span id="L-22"><a href="#L-22"><span class="linenos">22</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.deconv</span>
+</span><span id="L-23"><a href="#L-23"><span class="linenos">23</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.peaks</span>
+</span><span id="L-24"><a href="#L-24"><span class="linenos">24</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.psf</span>
+</span><span id="L-25"><a href="#L-25"><span class="linenos">25</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.sim2ddiff</span>
+</span><span id="L-26"><a href="#L-26"><span class="linenos">26</span></a><span class="kn">import</span><span class="w"> </span><span class="nn">idiff.sim4dstem</span>
 </span></pre></div>
 
 

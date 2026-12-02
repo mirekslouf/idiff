@@ -7,7 +7,9 @@ IDIFF :: Improve electron diffraction patterns
 	- deconv = advanced deconvolution methods (beyond RL)
 	- peaks = functions to detect peaks on 2D diffraction patterns
 	- psf = functions to estimate 2D-PSF = 2D point spread function
+	- sim2ddiff = simulate 2D monocrystal diffraction patterns
 	- sim4dstem = simulate 4D-STEM datasets with defined SNR ratio
+
 
 Quick start
 -----------
